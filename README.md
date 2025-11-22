@@ -386,3 +386,5 @@ Pour toute question ou amélioration :
 ---
 
 **Note** : Ce système est conçu pour être flexible et s'adapter à différentes configurations. N'hésite pas à ajuster les paramètres selon tes besoins spécifiques.
+![GitHub](https://img.shields.io/github/license/couse1/shelly-fronius-water-heater)
+![GitHub stars](https://img.shields.io/github/stars/couse1/shelly-fronius-water-heater)
