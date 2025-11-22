@@ -1,0 +1,31 @@
+# Fichiers de configuration locale (à ne pas versionner)
+config-local.js
+*.local.js
+
+# Logs
+*.log
+logs/
+
+# Fichiers temporaires
+*.tmp
+*.bak
+*~
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node modules (si utilisation future)
+node_modules/
+package-lock.json
+
+# Fichiers de test
+test-*.js
+debug-*.js
